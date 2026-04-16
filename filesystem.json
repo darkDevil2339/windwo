@@ -1,0 +1,76 @@
+    {
+        "C": {
+            "Users": {
+                "Admin": {
+                    "Documents": {
+                        "file1.txt": "Content of file 1",
+                        "file2.txt": "Content of file 2"
+                    },
+                    "Pictures": {
+                        "photo1.jpg": "Image data for photo 1",
+                        "photo2.jpg": "Image data for photo 2"
+                    },
+                    "Downloads": {
+                        "installer.exe": "Executable installer file",
+                        "archive.zip": "Compressed archive file"
+                    },
+                    "Desktop": {
+                        "test.txt": "Sample text file on desktop"
+                    },
+                    "Videos": {
+                        "video1.mp4": "Video file 1",
+                        "video2.mp4": "Video file 2"
+                    },
+                    "Music": {
+                        "song1.mp3": "Audio file 1",
+                        "song2.mp3": "Audio file 2"
+                    },
+                    "OneDrive": {
+                        "shared_document.docx": "Document shared via OneDrive",
+                        "presentation.pptx": "PowerPoint presentation"
+                    },
+                    "Recycle": {
+                        "deleted_file.txt": "Content of deleted file",
+                        "old_photo.jpg": "Old photo that was deleted"
+                    }
+                }
+            },
+            "Program Files": {
+                "App1": {
+                    "app.exe": "Main executable for App1",
+                    "config.json": "{ \"setting\": \"value\" }"
+                },
+                "App2": {
+                    "app.exe": "Main executable for App2",
+                    "readme.txt": "Readme file for App2"
+                }
+            },
+            "System": {
+                "drivers": {
+                    "driver1.sys": "System driver file 1",
+                    "driver2.sys": "System driver file 2"
+                },
+                "config": {
+                    "system.ini": "System configuration file",
+                    "network.cfg": "Network configuration file"
+                }
+            },
+            "Temp": {
+                "tempfile.tmp": "Temporary file used by applications",
+                "cache.dat": "Cache data file"
+            },
+            "Windows": {
+                "System32": {
+                    "cmd.exe": "Command prompt executable",
+                    "notepad.exe": "Notepad text editor executable"
+                },
+                "Fonts": {
+                    "arial.ttf": "Arial font file",
+                    "times.ttf": "Times New Roman font file"
+                }
+            },
+            "My": {
+                "C": "My Computer"
+            }
+        }
+    }

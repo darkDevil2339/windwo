@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <div class="desktop">
+        <div class="taskbar">
+            <div class="startb"><img src="start.png" alt="" srcset=""></div>
+            <div class="winsearch"><input type="text" id="winsearch" placeholder="🔍 Search" autocomplete="none"></div>
+            <div class="taskapp">
+                <ul class="taskappul">
+                    <li class="new_desktop"><img src="new_desktop.png" alt="" srcset=""></li>
+                    <li class="filexplore">
+                        <p>🗂️</p>
+                    </li>
+                    <li class="notepad"">
+                        <p>📝</p>
+                    </li>
+                </ul>
+                <div class=" new_desk">
+                        <p>New desktop</p>
+                        <div class="new_screen">
+                            <p>+</p>
+                        </div>
+            </div>
+        </div>
+        <div class="othertask"></div>
+    </div>
+    <div class="startwin">
+        <div class="startwinapps">
+            <ul class="startapps">
+                <li class="startappli" id="filexplore">
+                    <p>🗂️ File Explorer</p>
+                </li>
+                <li class="startappli" id="notepad">
+                    <p>📝 Notepad</p>
+                </li>
+                <li class="startappli" id="startapp3">
+                    <p>🖥️ Settings</p>
+                </li>
+                <li class="startappli" id="startapp4">
+                    <p>📂 Documents</p>
+                </li>
+                <li class="startappli" id="startapp5">
+                    <p>📂 Downloads</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </div>
+    <div class="filexwin">
+        <div class="title" id="title">File Explore</div>
+        <div class="buttons">
+            <button class="minimize">-</button>
+            <button class="maximize">🗖</button>
+            <button class="close">X</button>
+        </div>
+        <div class="filexcontent">
+            <div class="vr"></div>
+            <div class="filexcontentul">
+                <li class="filexcontentli" id="Documents"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Documents</p>
+                </li>
+                <li class="filexcontentli" id="Downloads"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Downloads</p>
+                </li>
+                <li class="filexcontentli" id="Pictures"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Pictures</p>
+                </li>
+                <li class="filexcontentli" id="Videos"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Videos</p>
+                </li>
+                <li class="filexcontentli" id="Music"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Music</p>
+                </li>
+
+                <hr>
+
+                <li class="filexcontentli" id="Desktop"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Desktop</p>
+                </li>
+                <li class="filexcontentli" id="OneDrive"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ OneDrive</p>
+                </li>
+                <li class="filexcontentli" id="Recycle"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Recycle Bin</p>
+                </li>
+                <li class="filexcontentli" id="System"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ System</p>
+                </li>
+
+                <hr>
+
+                <li class="filexcontentli" id="My"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ My Computer</p>
+                </li>
+                <li class="filexcontentli" id="Network"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Network</p>
+                </li>
+                <li class="filexcontentli" id="This"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ This PC</p>
+                </li>
+                <li class="filexcontentli" id="C"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Local Disk (C:)</p>
+                </li>
+            </div>
+        </div>
+        <div class="total_item">
+            <p>Total:0</p>
+        </div>
+        <div class="content"></div>
+    </div>
+    <div class="notepadwin">
+        <div class="title" id="notepad_title">Notepad</div>
+        <div class="buttons">
+            <button class="minimize">-</button>
+            <button class="maximize">🗖</button>
+            <button class="close">X</button>
+        </div>
+        <div class="options">
+            <button class="save">💾 Save</button>
+            <button class="open" onclick="openwindow()">📂 Open</button>
+            <button class="new">🆕 New</button>
+        </div>
+        <textarea class="notepad_textarea"></textarea>
+    </div>
+    <div class="openwin">
+        <div class="title" id="title">Open File</div>
+        <div class="buttons">
+            <button class="maximize">🗖</button>
+            <button class="close">X</button>
+        </div>
+        <div class="filexcontent">
+            <div class="vr"></div>
+            <div class="filexcontentul">
+                <li class="filexcontentli" id="Documents"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Documents</p>
+                </li>
+                <li class="filexcontentli" id="Downloads"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Downloads</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent9"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Pictures</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent10"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Videos</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent11"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Music</p>
+                </li>
+            </div>
+            <hr>
+            <div class="filexcontentul">
+                <li class="filexcontentli" id="filexcontent0"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Desktop</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent1"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ OneDrive</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent2"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Recycle Bin</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent3"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ System</p>
+                </li>
+            </div>
+            <hr>
+            <div class="filexcontentul">
+                <li class="filexcontentli" id="filexcontent4"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ My Computer</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent5"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Network</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent6"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ This PC</p>
+                </li>
+                <li class="filexcontentli" id="filexcontent7"><img src="folder.png" alt="" srcset="">
+                    <p>🗂️ Local Disk (C:)</p>
+                </li>
+            </div>
+            <div class="content"></div>
+        </div>
+        <div class="searchfile">
+            <input type="text" class="searchfileinput" placeholder="Search files..." autocomplete="off"
+                autocorrect="off" spellcheck="false">
+            <button id="openfiles">Open</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
